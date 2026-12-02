@@ -1,0 +1,94 @@
+{
+    "bots": [
+        {
+            "bot_id": 1,
+            "auth_bot_login": {
+                "access_token": "8523518348:F81589B06266F8801535C075C774590D62DAA61791968C00C1AB542A3CD0C15C"
+            },
+            "access_bot": [
+                {
+                    "uid": "8523518348",
+                    "expire": "2027-01-01 19:09:30",
+                    "created_at": "2026-12-02 19:09:30",
+                    "updated_at": "2026-12-02 19:09:30"
+                }
+            ],
+            "active_clan": true,
+            "botid": 19313903090,
+            "nickname": "khanh⁴⁴²⁸⁵³¹",
+            "type": "telegram"
+        },
+        {
+            "bot_id": 2,
+            "auth_bot_login": {
+                "access_token": "8523518478:9E1AE37583327DC518D42D730613C17F1BCA72879F5B0BC6356B2E65E63BBEC5"
+            },
+            "access_bot": [
+                {
+                    "uid": "8523518478",
+                    "expire": "2027-01-01 19:09:33",
+                    "created_at": "2026-12-02 19:09:33",
+                    "updated_at": "2026-12-02 19:09:33"
+                }
+            ],
+            "active_clan": true,
+            "botid": 19313903549,
+            "nickname": "khanhmod²⁷⁴⁵",
+            "type": "telegram"
+        },
+        {
+            "bot_id": 3,
+            "auth_bot_login": {
+                "access_token": "8523518370:EA6C844DC8882FB76019F30694E6D8EB21B750F327A8878896BDD33EFBB3B17C"
+            },
+            "access_bot": [
+                {
+                    "uid": "8523518370",
+                    "expire": "2027-01-01 19:09:34",
+                    "created_at": "2026-12-02 19:09:34",
+                    "updated_at": "2026-12-02 19:09:34"
+                }
+            ],
+            "active_clan": true,
+            "botid": 19313903328,
+            "nickname": "khanh⁷⁴⁶⁷³⁸¹",
+            "type": "telegram"
+        },
+        {
+            "bot_id": 4,
+            "auth_bot_login": {
+                "access_token": "8523518506:B5E348899EC3045680309EA47955BEBDDE8E884BCFC966FA95879F1CC7698874"
+            },
+            "access_bot": [
+                {
+                    "uid": "8523518506",
+                    "expire": "2027-01-01 19:09:35",
+                    "created_at": "2026-12-02 19:09:35",
+                    "updated_at": "2026-12-02 19:09:35"
+                }
+            ],
+            "active_clan": true,
+            "botid": 19313903758,
+            "nickname": "khanhmod⁴¹¹⁴",
+            "type": "telegram"
+        },
+        {
+            "bot_id": 5,
+            "auth_bot_login": {
+                "access_token": "8523518557:C09F9362AAC76FC47BDA9509E540967B1A7B57165DBB799826AFE3E017F74862"
+            },
+            "access_bot": [
+                {
+                    "uid": "8523518557",
+                    "expire": "2027-01-01 19:09:36",
+                    "created_at": "2026-12-02 19:09:36",
+                    "updated_at": "2026-12-02 19:09:36"
+                }
+            ],
+            "active_clan": true,
+            "botid": 19313903980,
+            "nickname": "khanh¹⁸⁹²⁷⁶⁵",
+            "type": "telegram"
+        }
+    ]
+}
